@@ -9,6 +9,12 @@
     "build": "plasmo build",
     "package": "plasmo package"
   },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
   "dependencies": {
     "plasmo": "0.90.5",
     "react": "18.2.0",

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Arrow head -->
+  <path d="
+      M24 64
+      L64 16
+      L104 64
+      Z
+    " fill="#FF4500"></path>
+
+  <!-- Arrow stem -->
+  <rect x="48" y="64" width="32" height="48" rx="6" fill="#FF4500"></rect>
+</svg>
